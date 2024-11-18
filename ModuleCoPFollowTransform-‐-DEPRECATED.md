@@ -22,6 +22,8 @@ MODULE
 ***
 <details>
 <summary>Changelog</summary>
+v0.3.0:<br>
+- Deprecated ModuleCoPFollowTransform in favour of ModuleCenterFollowTransform.<br>
 v0.2.0:<br>
 - Updated ModuleCoPFollowTransform to make better use of part prefabs while still supporting B9PS OnLoad calls.<br>
 v0.1.0:<br>
