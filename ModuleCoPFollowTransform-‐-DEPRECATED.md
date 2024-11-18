@@ -4,7 +4,7 @@
 ## Description
 `ModuleCoPFollowTransform` is a part module orginally written by SofieBrink for KSPCPM.<br>
 This module makes a part's CoP (Center of Pressure) Offset automatically follow a transform as defined in the config file.
-**WARNING** This module is deprecated and will be removed, please use `ModuleCenterFollowTransform` instead!
+<br><br>**WARNING** This module is deprecated and will be removed, please use `ModuleCenterFollowTransform` instead!
 ## Usage
 ### Config entries
 Name: **`transformName`**<br>
