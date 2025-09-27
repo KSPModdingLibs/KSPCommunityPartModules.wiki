@@ -46,5 +46,5 @@ MODULE
 <details>
 <summary>Changelog</summary>
 v0.3.0:<br>
-- Added ModuleCoPFollowTransform.<br>
+- Added ModuleCenterFollowTransform.<br>
 </details>
