@@ -1,6 +1,6 @@
 # ModuleCoPFollowTransform - DEPRECATED
 **Added in:** `v0.1.0`<br>
-**Last Updated in:** `v0.2.0`
+**Last Updated in:** `v0.2.0`<br>
 **Removed in:** `v0.5.0`
 ## Description
 `ModuleCoPFollowTransform` is a part module orginally written by SofieBrink for KSPCPM.<br>
