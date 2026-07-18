@@ -23,6 +23,8 @@ MODULE
 ***
 <details>
 <summary>Changelog</summary>
+v0.5.0:<br>
+- Permanently removed ModuleCoPFollowTransform as it has been superceded by ModuleCenterFollowTransform.<br>
 v0.3.0:<br>
 - Deprecated ModuleCoPFollowTransform in favour of ModuleCenterFollowTransform.<br>
 v0.2.0:<br>
